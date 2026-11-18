@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>سياسة الخصوصية — خلّصنا</title>
+<style>
+  :root { color-scheme:light dark; --paper:#FBF7EE; --ink:#182746; --teal:#244DD8; --line:#E8E1D4; }
+  @media (prefers-color-scheme: dark) { :root { --paper:#101827; --ink:#F3F0E8; --teal:#A7BBFF; --line:#2A3850; } }
+  body { margin:0; background:var(--paper); color:var(--ink); font:17px/1.75 "Tajawal", system-ui, "Segoe UI", Tahoma, sans-serif; }
+  main { max-width:760px; margin:0 auto; padding:28px 18px 60px; }
+  h1 { color:var(--teal); font-size:28px; margin:0 0 4px; }
+  h2 { color:var(--teal); font-size:20px; margin:28px 0 6px; }
+  .date { opacity:.7; margin:0 0 20px; }
+  ul { padding-inline-start:22px; }
+  hr { border:0; border-top:1px solid var(--line); margin:40px 0; }
+  section[lang="en"] { direction:ltr; text-align:left; }
+  a { color:var(--teal); }
+  .warn { color:#D32F2F; font-weight:900; }
+  @media (prefers-color-scheme: dark) { .warn { color:#FF6B6B; } }
+  .bar { position:sticky; top:0; z-index:5; background:var(--paper); border-bottom:1px solid var(--line); padding:8px 14px; }
+  .back { font:inherit; font-size:16px; font-weight:700; color:var(--teal); background:none; border:1.5px solid var(--teal); border-radius:999px; padding:6px 16px; min-height:44px; cursor:pointer; }
+  .back:active { opacity:.7; }
+</style>
+</head>
+<body>
+<div class="bar"><button type="button" class="back" id="back" aria-label="رجوع / Back">&rarr; رجوع &middot; Back</button></div>
+<script>
+  document.getElementById("back").addEventListener("click", function () {
+    var same = document.referrer && document.referrer.indexOf(location.origin) === 0;
+    if (same && history.length > 1) history.back(); else location.href = "https://khallasna.onrender.com/";
+  });
+</script>
+<main>
+<h1>سياسة الخصوصية — خلّصنا</h1>
+<p class="date">آخر تحديث: 15 نوفمبر 2026</p>
+
+<p>«خلّصنا» تطبيق بيساعد الأهل يفهموا واجب الرياضيات بتاع ولادهم في المرحلة الابتدائية ويشرحوه لهم، وفيه وضع تمرين للطفل. الصفحة دي بتقول بالظبط إيه اللي بيحصل لبياناتك.</p>
+
+<p><strong>«خلّصنا» تطبيق مستقل، وليس تابعًا لوزارة التربية والتعليم أو أي جهة حكومية، ولا معتمدًا منها.</strong> شروط الاستخدام: <a href="terms.html">من هنا</a>.</p>
+
+<h2>ملخص سريع</h2>
+<ul>
+  <li>مفيش حسابات ولا تسجيل دخول. مش بنطلب اسم ولا رقم تليفون ولا إيميل.</li>
+  <li><strong>سيرفر خلّصنا مش بيحفظ صور الواجب.</strong> الصورة بتتقري في ذاكرة السيرفر بس، وبعدين بتتمسح. مش بتتكتب على أي ديسك ومش بنحتفظ بنسخة منها.</li>
+  <li>مفيش إعلانات، ومفيش أدوات تتبّع أو تحليلات من شركات تانية.</li>
+  <li>مش بنبيع ولا بنشارك أي بيانات لأغراض تسويق.</li>
+</ul>
+
+<h2>صور الواجب</h2>
+<p>لما تصوّر سؤال، الصورة بتتبعت بشكل مشفّر لسيرفر خلّصنا، واللي بيبعتها لخدمة ذكاء اصطناعي (AI) عشان تتقري وتتحول لنص. الصورة بتفضل في ذاكرة السيرفر بس أثناء القراءة، ومش بتتحفظ في أي قاعدة بيانات أو ملف. حسب الشروط التجارية لمزوّد خدمة الـAI، البيانات اللي بتوصله عن طريق الخدمة دي مش بتُستخدم في تدريب نماذجه. ننصح إن الصورة تكون للسؤال بس، من غير وجوه أو أسماء. بعد التصوير بيظهر إطار تقتطع بيه السؤال، والجزء اللي برّا الإطار مش بيسيب موبايلك. وبنعيد حفظ الصورة على موبايلك قبل الإرسال، فبتتشال منها بيانات المكان والوقت والجهاز المخزّنة جواها.</p>
+<p><strong>لو الصورة طلعت فيها طفل أو شخص أو أي حاجة مش واجب:</strong> بنتعامل معاها بالظبط زي أي صورة تانية. مش بنحفظها ولا بنطلع منها أي معلومة، والتطبيق بيرد «مالقيناش مسألة في الصورة». لكن الصورة بتتبعت فعلًا لخدمة الـAI عشان تتفحص، ومزوّد الخدمة ممكن يحتفظ بالمدخلات لفترة محدودة (لحد ٣٠ يوم حسب سياسته المنشورة)، وممكن أكتر من كده لو أنظمة الأمان عنده علّمت الطلب كمخالفة. عشان كده: <span class="warn">متصوّرش أطفال أو وجوه أبدًا</span>، ولو صوّرت صورة بالغلط صوّر الواجب تاني وامسح الصورة من موبايلك.</p>
+
+<h2>الأسئلة والحلول</h2>
+<p>نص السؤال بيتبعت للسيرفر عشان يتحل، والحل بيرجع للتطبيق. وفي حالات قليلة (بعض المسائل الكلامية) نص السؤال بيتبعت كمان لخدمة الـAI عشان تفهم صياغته. مش بنحتفظ بالأسئلة ولا بالحلول بعد ما الرد يوصل. السيرفر بيسجل أرقام عامة بس (زي عدد الأسئلة في الصورة وتكلفة القراءة)، من غير محتوى السؤال. شركة استضافة السيرفر ممكن تحتفظ بسجلات طلبات الاتصال بالسيرفر (زي عنوان الـIP ووقت الطلب) لفترة محدودة حسب خطتها، وده خارج سيطرتنا، ومش بنستخدمها في أي حاجة غير تشغيل الخدمة وحمايتها.</p>
+
+<h2>عنوان الإنترنت (IP)</h2>
+<p>عشان نمنع الاستخدام الزايد، السيرفر بيعدّ عدد الصور اللي اتقرت من كل عنوان IP خلال ساعة. العدّاد ده في الذاكرة بس، وبيتمسح لوحده بعد ساعة، ومش بيتربط بأي معلومة تانية.</p>
+
+<h2>البيانات اللي على موبايلك</h2>
+<p>التطبيق بيحفظ على موبايلك بس (مش عندنا) حاجات زي: الصف الدراسي اللي اخترته، وإنك بتذاكر مع ولد ولا بنت (عشان صياغة الكلام بس)، تشغيل/إيقاف الصوت، ونجوم الطفل في وضع التمرين، وآخر ٦ مسائل اتحلّت (نص السؤال والحل، وإجابة الطفل لو اتكتبت) عشان ترجعلها من الشاشة الرئيسية. تقدر تمسحها في أي وقت من إعدادات الموبايل (مسح بيانات التطبيق). كمان، آخر صورة صوّرتها بتفضل نسخة منها في مساحة التطبيق الخاصة على موبايلك (محدش غيرنا يقدر يوصلها) لحد ما تصوّر صورة تانية أو تمسح بيانات التطبيق. ونظام أندرويد ممكن ياخد نسخة احتياطية تلقائية من بيانات التطبيق في حساب Google بتاعك أنت، مش عندنا.</p>
+
+<h2>الكاميرا والصوت</h2>
+<p>زرار «صوّر» بيفتح تطبيق الكاميرا بتاع موبايلك، والصورة بتتبعت بس لما تختارها. التطبيق مش بيطلب صلاحية الكاميرا ومش بيفتحها لوحده. صوت التشجيع في وضع الطفل بيتعمل بمحرك النطق الموجود على موبايلك، من غير ما يتبعت أي حاجة للإنترنت.</p>
+
+<h2>الأطفال</h2>
+<p>وضع التمرين معمول للأطفال تحت إشراف الأهل. مش بنجمع أي معلومات شخصية من الطفل، ومفيش فيه إعلانات ولا روابط لمواقع تانية ولا شراء.</p>
+
+<h2>التغييرات</h2>
+<p>لو غيّرنا السياسة دي، هنحدّث التاريخ اللي فوق، ولو التغيير مهم هنوضحه جوه التطبيق.</p>
+
+<h2>التواصل</h2>
+<p>لأي سؤال عن الخصوصية: <a href="mailto:khallasna@gmail.com">khallasna@gmail.com</a></p>
+
+<hr>
+
+<section lang="en">
+<h1>Privacy Policy — Khallasna</h1>
+<p class="date">Last updated: 15 November 2026</p>
+<p>Khallasna helps parents understand their primary-school child's maths homework and explain it, and includes a practice mode for the child. This page explains exactly what happens to your data.</p>
+<p><strong>Khallasna is an independent app, not affiliated with or endorsed by the Egyptian Ministry of Education or any government body.</strong> Terms of use: <a href="terms.html">here</a>.</p>
+
+<h2>Summary</h2>
+<ul>
+  <li>No accounts or sign-in. We do not ask for a name, phone number or email.</li>
+  <li><strong>The Khallasna server does not store homework photos.</strong> A photo is read in the server's memory only, then discarded. It is never written to disk and we keep no copy.</li>
+  <li>No advertising, and no third-party analytics or tracking.</li>
+  <li>We do not sell or share data for marketing.</li>
+</ul>
+<h2>Homework photos</h2>
+<p>When you photograph a question, the image is sent over an encrypted connection to the Khallasna server, which passes it to an AI service to read it and turn it into text. The image exists only in server memory while it is being read; it is never written to a database or file. Under the AI provider's commercial terms, data sent through this service is not used to train its models. Please photograph the question only, without faces or names. After you take the photo, a frame appears for you to crop to the question; the part outside the frame never leaves your phone. The photo is also re-saved on your phone before sending, which removes the location, time and device details stored inside it.</p>
+<p><strong>If a photo turns out to contain a child, a person or anything that is not homework:</strong> it is handled exactly like any other photo. We do not keep it and we extract nothing from it, and the app replies "no question found". However, the photo is still sent to the AI service to be examined, and the provider may keep the input for a limited period (up to 30 days according to its published policy), and longer if its safety systems flag a request as a violation. So <span class="warn">never photograph children or faces</span>, and if you take one by mistake, delete it from your phone.</p>
+<h2>Questions and solutions</h2>
+<p>The question text is sent to the server to be solved and the solution is returned to the app. In a few cases (some word problems) the question text is also sent to the AI service to interpret its wording. We do not keep questions or solutions after the response is sent. Server logs contain only aggregate numbers (such as how many questions a photo contained and its processing cost), never the question content. The company that hosts our server may keep its own connection logs (such as IP address and request time) for a limited period depending on its plan; this is outside our control, and we do not use them for anything other than running and protecting the service.</p>
+<h2>IP address</h2>
+<p>To prevent abuse, the server counts photo reads per IP address over one hour. This counter lives in memory only, expires automatically after an hour, and is not linked to any other information.</p>
+<h2>Data on your phone</h2>
+<p>The app stores a few settings on your device only (not on our servers): the selected school grade, sound on/off, the child's practice stars, and the last 6 solved questions (question text, solution, and the child's answer if one was typed) so you can reopen them from the home screen. You can delete them at any time by clearing the app's data in your phone settings. Also, a copy of the last photo you took stays in the app's private storage on your phone (no other app can reach it) until you take another photo or clear the app's data. Android may also make an automatic backup of the app's data to your own Google account, not to us.</p>
+<h2>Camera and sound</h2>
+<p>The "photo" button opens your phone's own camera app; an image is sent only when you choose it. The app does not request camera permission and never opens the camera by itself. The cheering voice in kid mode uses your phone's built-in text-to-speech engine; nothing is sent over the internet for it.</p>
+<h2>Children</h2>
+<p>Practice mode is designed for children under parental supervision. We collect no personal information from children, and practice mode contains no advertising, no external links and no purchases.</p>
+<h2>Changes</h2>
+<p>If we change this policy we will update the date above, and explain significant changes inside the app.</p>
+<h2>Contact</h2>
+<p>Privacy questions: <a href="mailto:khallasna@gmail.com">khallasna@gmail.com</a></p>
+</section>
+</main>
+</body>
+</html>
